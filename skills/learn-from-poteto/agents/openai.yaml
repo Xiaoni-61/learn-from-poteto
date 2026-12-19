@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learn from Poteto"
+  short_description: "Scope, test and hand off work with AI agents"
+  default_prompt: "Use $learn-from-poteto to check the brief, carry out my task, and verify the result."
