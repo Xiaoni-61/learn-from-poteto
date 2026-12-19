@@ -1,27 +1,29 @@
-# Agent Playbook
+# Learn from Poteto
 
-[English](README.md) · **简体中文** · [SKILL.md](skills/agent-playbook/SKILL.md)
+[English](README.md) · **简体中文** · [SKILL.md](skills/learn-from-poteto/SKILL.md)
 
-把日常使用 AI Agent 的 15 条经验做成了一个可安装的 Skill，适合写作、调研、数据分析和编程。Agent 会根据任务挑选合适的做法，尽早发现理解偏差，交付前检查结果。
+灵感来自 **土豆姐 Lauren Tan（[@poteto](https://x.com/poteto)）** 的[这场直播](https://x.com/i/broadcasts/2YRJmylAQLqRZa)。她用 4 个半小时，演示了怎么指挥 AI Agent 做出两款游戏原型。
+
+我从直播里提炼出 15 条适合日常工作的技巧，独立整理成了这个 Skill。写作、调研、分析数据或编程时，Agent 会按需选用，比如批量处理前先试几个容易出错的样本，交付前再检查结果。
 
 ## 一分钟上手
 
 使用 [Skills CLI](https://github.com/vercel-labs/skills) 安装，按提示选择你常用的 Agent。
 
 ```sh
-npx skills add Xiaoni-61/agent-playbook --skill agent-playbook
+npx skills add Xiaoni-61/learn-from-poteto --skill learn-from-poteto
 ```
 
 如果使用 [Codex](https://developers.openai.com/codex/skills/)，也可以直接把下面这句话发给它。
 
 ```text
-$skill-installer 请安装 https://github.com/Xiaoni-61/agent-playbook/tree/main/skills/agent-playbook
+$skill-installer 请安装 https://github.com/Xiaoni-61/learn-from-poteto/tree/main/skills/learn-from-poteto
 ```
 
 安装后开一个新会话，试着把下面这段话发给 Codex。
 
 ```text
-$agent-playbook 我准备把下面这个任务交给另一个 Agent，先帮我审一下。
+$learn-from-poteto 我准备把下面这个任务交给另一个 Agent，先帮我审一下。
 「把表格里的重复客户删掉。」
 举一个可能出错的例子，再帮我把要求改到可以验收。
 ```
@@ -57,39 +59,39 @@ $agent-playbook 我准备把下面这个任务交给另一个 Agent，先帮我�
 **改稿**
 
 ```text
-$agent-playbook 只精简中间两段，开头、结尾和引用的数字都不要动。只给我修改后的正文。
+$learn-from-poteto 只精简中间两段，开头、结尾和引用的数字都不要动。只给我修改后的正文。
 ```
 
 **调研**
 
 ```text
-$agent-playbook 按同一套标准比较附件里的三份方案。
+$learn-from-poteto 按同一套标准比较附件里的三份方案。
 指出哪条判断最影响最终选择，再核实原始出处能不能支撑这条判断。
 ```
 
 **批量分析**
 
 ```text
-$agent-playbook 先挑 20 条评论试标，包含几条褒贬都有的。
+$learn-from-poteto 先挑 20 条评论试标，包含几条褒贬都有的。
 找出容易混淆的标签和例子，先别处理剩余数据。
 ```
 
 **编程**
 
 ```text
-$agent-playbook 修复导出 CSV 时账号 ID 开头的 0 丢失的问题。
+$learn-from-poteto 修复导出 CSV 时账号 ID 开头的 0 丢失的问题。
 先复现，改完检查实际导出的文件，再确认金额字段还能正常计算。
 ```
 
 **交接**
 
 ```text
-$agent-playbook 给新会话写份交接说明。
+$learn-from-poteto 给新会话写份交接说明。
 写清现在采用的方案、已经验证的结果、试过没用的办法，以及接下来第一步做什么。
 ```
 
-[Skill 目录](skills/agent-playbook/)里只有 Markdown 指令和可选的 Codex 界面配置。单个 Agent 就能使用，具体能调哪些工具、能否并行或委派任务，取决于宿主和你的授权。
+[Skill 目录](skills/learn-from-poteto/)里只有 Markdown 指令和可选的 Codex 界面配置。单个 Agent 就能使用，具体能调哪些工具、能否并行或委派任务，取决于宿主和你的授权。
 
-## 灵感来源
+## 延伸阅读
 
-这份独立整理的 Skill 受 [Lauren Tan（@poteto）的开发直播](https://x.com/i/broadcasts/2YRJmylAQLqRZa)和 [@0xaneri](https://x.com/0xaneri/status/2132897573266772327)、[@meow2149](https://x.com/meow2149/status/2133012717850214596) 的笔记启发。文中的例子按日常工作场景改写。
+整理时还参考了两份笔记。[@0xaneri](https://x.com/0xaneri/status/2132897573266772327) 剪出了直播里的 20 个片段，[@meow2149](https://x.com/meow2149/status/2133012717850214596) 则结合日常开发分享了 12 条使用技巧。
