@@ -1,27 +1,29 @@
-# Agent Playbook
+# Learn from Poteto
 
-**English** · [简体中文](README-zh.md) · [SKILL.md](skills/agent-playbook/SKILL.md)
+**English** · [简体中文](README-zh.md) · [SKILL.md](skills/learn-from-poteto/SKILL.md)
 
-An installable skill that helps an AI agent catch misunderstandings early and check its own work. It covers 15 practices for writing, research, data analysis and coding. The agent picks the ones that fit your task.
+Inspired by **Lauren Tan ([@poteto](https://x.com/poteto))** and her [4½-hour livestream building a game with AI agents](https://x.com/i/broadcasts/2YRJmylAQLqRZa).
+
+This independent Agent Skill adapts 15 practices from the stream for writing, research, data analysis and coding. Your agent picks the ones that fit the task, from checking assumptions before a batch run to verifying the final result.
 
 ## Try it in a minute
 
 Install with the [Skills CLI](https://github.com/vercel-labs/skills) and choose your agent when prompted.
 
 ```sh
-npx skills add Xiaoni-61/agent-playbook --skill agent-playbook
+npx skills add Xiaoni-61/learn-from-poteto --skill learn-from-poteto
 ```
 
 In [Codex](https://developers.openai.com/codex/skills/), you can also ask the built-in installer directly.
 
 ```text
-$skill-installer install https://github.com/Xiaoni-61/agent-playbook/tree/main/skills/agent-playbook
+$skill-installer install https://github.com/Xiaoni-61/learn-from-poteto/tree/main/skills/learn-from-poteto
 ```
 
 Start a new session after installation. Try this prompt in Codex.
 
 ```text
-$agent-playbook Review this request before I give it to another agent.
+$learn-from-poteto Review this request before I give it to another agent.
 “Remove duplicate customers from the spreadsheet.”
 Give me one way this could go wrong and rewrite the request so I can check the result.
 ```
@@ -57,40 +59,40 @@ The agent can now check a specific failure. You can decide whether the rule fits
 **Writing**
 
 ```text
-$agent-playbook Tighten only the middle two paragraphs of this draft.
+$learn-from-poteto Tighten only the middle two paragraphs of this draft.
 Keep the opening, conclusion and every quoted figure unchanged. Return only the edited draft.
 ```
 
 **Research**
 
 ```text
-$agent-playbook Compare the three proposals I attached using the same criteria.
+$learn-from-poteto Compare the three proposals I attached using the same criteria.
 Tell me which claim most affects the decision and whether its source supports it.
 ```
 
 **Batch analysis**
 
 ```text
-$agent-playbook Pilot these labels on 20 reviews, including mixed opinions.
+$learn-from-poteto Pilot these labels on 20 reviews, including mixed opinions.
 Show where the rules disagree and stop before labeling the remaining reviews.
 ```
 
 **Coding**
 
 ```text
-$agent-playbook Fix the CSV export that drops leading zeros from account IDs.
+$learn-from-poteto Fix the CSV export that drops leading zeros from account IDs.
 Reproduce it first, test the exported file and check that numeric amounts still work.
 ```
 
 **Handoff**
 
 ```text
-$agent-playbook Write a handoff for a fresh session. Include the active decision,
+$learn-from-poteto Write a handoff for a fresh session. Include the active decision,
 what you verified, which attempts failed, and the first thing to do next.
 ```
 
-The [skill](skills/agent-playbook/) contains Markdown instructions and optional Codex interface metadata. It works with one agent. Tool access, delegation and execution depend on the host and your permissions.
+The [skill](skills/learn-from-poteto/) contains Markdown instructions and optional Codex interface metadata. It works with one agent. Tool access, delegation and execution depend on the host and your permissions.
 
-## Inspiration
+## Further reading
 
-This independent adaptation grew out of [Lauren Tan’s live development session](https://x.com/i/broadcasts/2YRJmylAQLqRZa) and notes by [@0xaneri](https://x.com/0xaneri/status/2132897573266772327) and [@meow2149](https://x.com/meow2149/status/2133012717850214596). The examples here adapt the ideas to everyday work.
+Two recaps helped shape this adaptation. [@0xaneri](https://x.com/0xaneri/status/2132897573266772327) collected 20 highlights from the stream, and [@meow2149](https://x.com/meow2149/status/2133012717850214596) applied the ideas to everyday software development.
