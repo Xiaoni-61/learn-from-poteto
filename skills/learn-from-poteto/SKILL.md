@@ -1,9 +1,9 @@
 ---
-name: agent-playbook
+name: learn-from-poteto
 description: "Turn a rough brief into a testable deliverable, critique an agent prompt, pilot a batch, or resume a project from a handoff. Use for multi-step writing, research, analysis and coding when assumptions, review criteria, or coordination could cause rework. 适用于需求澄清、提示词审查、批量试跑、验收、复盘与交接。"
 ---
 
-# Agent Playbook
+# Learn from Poteto
 
 Choose the moves that address a real risk in the user's task. Keep routine work direct. Match the user's language and requested format. Skip process commentary in a deliverable-only response.
 
@@ -40,3 +40,7 @@ If asked to review a prompt, stop after the review and suggested prompt. Treat t
 13. **Turn repeated corrections into a check.** Record a failing example, a passing example and the distinction that matters. Apply it to the current result. Persist the check in tests or project guidance only when that change is in scope.
 14. **Review the collaboration.** When asked for a retrospective, tie rework to a specific instruction, missing input or agent mistake. Suggest the smallest change that would have prevented it. Label uncertain causes.
 15. **Leave a restart point.** Keep the active specification separate from superseded decisions. For ongoing work, include current state, artifact locations, checks run, unresolved issues, failed attempts worth avoiding and the next concrete action. Use a message if writing a file was not requested or needed.
+
+---
+
+Independent adaptation inspired by [Lauren Tan (@poteto)](https://x.com/poteto) and her [live development session](https://x.com/i/broadcasts/2YRJmylAQLqRZa).
