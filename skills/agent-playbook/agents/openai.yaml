@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Playbook"
+  short_description: "Scope, test and hand off work with AI agents"
+  default_prompt: "Use $agent-playbook to check the brief, carry out my task, and verify the result."
